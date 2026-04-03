@@ -42,3 +42,62 @@ ul {
     padding: 10px;
     margin: 10px 0;
 }
+
+/* RESPONSIVE TABLETTE */
+@media (max-width: 768px) {
+
+    .cv {
+        width: 90%; /* au lieu de 700px */
+        margin: 20px auto;
+    }
+
+    .header {
+        padding: 20px;
+    }
+
+    .photo {
+        width: 60px;
+        height: 60px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }
+}
+
+/* RESPONSIVE TELEPHONE */
+@media (max-width: 480px) {
+
+    .cv {
+        width: 95%;
+    }
+
+    .header {
+        padding: 15px;
+    }
+
+    .photo {
+        width: 50px;
+        height: 50px;
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    p, li {
+        font-size: 13px;
+    }
+}
